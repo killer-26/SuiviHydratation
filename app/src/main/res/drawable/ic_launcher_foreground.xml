@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shadow / Ambient Glow Behind Water Drop -->
+    <path
+        android:fillColor="#1500E5FF"
+        android:pathData="M54,16 C54,16 24,48 24,72 C24,88.6 37.4,102 54,102 C70.6,102 84,88.6 84,72 C84,48 54,16 54,16 Z" />
+
+    <!-- Main Water Drop Body with Vibrant Turquoise Gradient -->
+    <path android:pathData="M54,20 C54,20 28,50 28,72 C28,86.4 39.6,98 54,98 C68.4,98 80,86.4 80,72 C80,50 54,20 54,20 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="20"
+                android:endX="54"
+                android:endY="98"
+                android:type="linear">
+                <item android:color="#00E5FF" android:offset="0.0" />
+                <item android:color="#00838F" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glossy Accent / Reflection Highlight (White with transparency) -->
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M40,56 C38,62 40,70 44,74 C45,75 46.5,74.5 46,73.5 C43,70.5 41,64 43.5,57 C44,55.5 41,54.5 40,56 Z" />
+</vector>
